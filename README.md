@@ -22,13 +22,13 @@ Meu foco técnico envolve **SQL, Python, Pandas, PostgreSQL e Business Intellige
 ## Stack e ferramentas
 
 <p>
-<img src="https://img.shields.io/badge/Python-14191A?style=for-the-badge&logo=python&logoColor=C8FF28" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-14191A?style=for-the-badge&logo=postgresql&logoColor=C8FF28" alt="SQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-14191A?style=for-the-badge&logo=postgresql&logoColor=C8FF28" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Pandas-14191A?style=for-the-badge&logo=pandas&logoColor=C8FF28" alt="Pandas" />
-<img src="https://img.shields.io/badge/Power_BI-14191A?style=for-the-badge&logo=powerbi&logoColor=C8FF28" alt="Power BI" />
-<img src="https://img.shields.io/badge/Git-14191A?style=for-the-badge&logo=git&logoColor=C8FF28" alt="Git" />
-<img src="https://img.shields.io/badge/Jupyter-14191A?style=for-the-badge&logo=jupyter&logoColor=C8FF28" alt="Jupyter" />
+<img src="assets/stack-python.svg" alt="Python" title="Python" width="100" height="100" />
+<img src="assets/stack-sql.svg" alt="SQL" title="SQL" width="100" height="100" />
+<img src="assets/stack-postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="100" height="100" />
+<img src="assets/stack-pandas.svg" alt="Pandas" title="Pandas" width="100" height="100" />
+<img src="assets/stack-power-bi.svg" alt="Power BI" title="Power BI" width="100" height="100" />
+<img src="assets/stack-git.svg" alt="Git" title="Git" width="100" height="100" />
+<img src="assets/stack-jupyter.svg" alt="Jupyter" title="Jupyter" width="100" height="100" />
 </p>
 
 ## Projetos em destaque

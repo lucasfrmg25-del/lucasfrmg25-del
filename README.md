@@ -36,9 +36,10 @@ Meu foco técnico envolve **SQL, Python, Pandas, PostgreSQL e Business Intellige
 | Projeto | Objetivo | Tecnologias / temas |
 |:--|:--|:--|
 | **[Fraud Analytics SQL](https://github.com/lucasfrmg25-del/fraud-analytics-sql)** | Explorar padrões transacionais e indicadores de risco | SQL · Fraud Analytics |
+| **[Fraud Detection ML](https://github.com/lucasfrmg25-del/fraud-detection-ml)** | Avaliar scores, thresholds e desempenho de classificação | Python · Scikit-learn · Fraud Analytics |
 | **[Fraud Analytics ML](https://github.com/lucasfrmg25-del/Fraud-Analytics-ML)** | Exploração de métodos de análise e modelagem de fraudes | Python · Machine Learning |
 | **[Triagem PIX](https://github.com/lucasfrmg25-del/Triagem_PIX)** | Filtrar transações e identificar operações prioritárias | Python · Análise de risco |
-| **[Automação de Extrato de Boletos](https://github.com/lucasfrmg25-del/Automa-o-de-Extrato-de-Boletos)** | Automatizar tratamento de dados de boletos | Python · PDF · Automação |
+| **[Automação de Extrato de Boletos](https://github.com/lucasfrmg25-del/Automa-o-de-Extrato-de-Boletos)** | Automatizar tratamento de dados de boletos | Python · PNG · Automação |
 | **[we_clean_CSV](https://github.com/lucasfrmg25-del/we_clean_CSV)** | Trabalhar com limpeza e preparação de arquivos | Dados · Qualidade |
 
 ## Meu fluxo de trabalho

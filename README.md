@@ -27,8 +27,10 @@ Meu foco técnico envolve **SQL, Python, Pandas, PostgreSQL e Business Intellige
 <img src="assets/stack-postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="100" height="100" />
 <img src="assets/stack-pandas.svg" alt="Pandas" title="Pandas" width="100" height="100" />
 <img src="assets/stack-power-bi.svg" alt="Power BI" title="Power BI" width="100" height="100" />
-<img src="assets/stack-git.svg" alt="Git" title="Git" width="100" height="100" />
+<img src="assets/stack-github.svg" alt="GitHub" title="GitHub" width="100" height="100" />
 <img src="assets/stack-jupyter.svg" alt="Jupyter" title="Jupyter" width="100" height="100" />
+<img src="assets/stack-numpy.svg" alt="NumPy" title="NumPy" width="100" height="100" />
+<img src="assets/stack-scikit-learn.svg" alt="Scikit-learn" title="Scikit-learn" width="100" height="100" />
 </p>
 
 ## Projetos em destaque
